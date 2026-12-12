@@ -1,0 +1,9 @@
+{
+  "n_pairs": 1488,
+  "frac_pairs_with_aligned_rows": 0.9966397849462365,
+  "mean_tracked_words_per_pair": 12.050403225806452,
+  "mean_cols_per_tracked_word": 1.306062127042552,
+  "n_aligned_target_rows": 13517,
+  "n_tracked_direct": 12300,
+  "n_tracked_omission": 5631
+}

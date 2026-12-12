@@ -1,0 +1,69 @@
+{
+  "pair_id": 18862,
+  "model": "gptoss",
+  "operating_threshold_R0.8": 0.123,
+  "source_tokens": [
+    "meiguo",
+    "gandao",
+    "buan",
+    ",",
+    "ouzhou",
+    "bian",
+    "congzhong",
+    "shouyi",
+    "."
+  ],
+  "target_tokens": [
+    "Europe",
+    "benefits",
+    "from",
+    "America",
+    "'s",
+    "unease",
+    "."
+  ],
+  "note": "D11 worked example. Feature = peak incoming cross-lingual binding on the source word. Omitted iff feat<=threshold.",
+  "per_word": [
+    {
+      "src_word_id": 7,
+      "word": "shouyi",
+      "class": "direct",
+      "peak_incoming_binding": 0.2196,
+      "classified_omission": false,
+      "correct": true
+    },
+    {
+      "src_word_id": 2,
+      "word": "buan",
+      "class": "direct",
+      "peak_incoming_binding": 0.204,
+      "classified_omission": false,
+      "correct": true
+    },
+    {
+      "src_word_id": 4,
+      "word": "ouzhou",
+      "class": "direct",
+      "peak_incoming_binding": 0.1628,
+      "classified_omission": false,
+      "correct": true
+    },
+    {
+      "src_word_id": 0,
+      "word": "meiguo",
+      "class": "direct",
+      "peak_incoming_binding": 0.1371,
+      "classified_omission": false,
+      "correct": true
+    },
+    {
+      "src_word_id": 5,
+      "word": "bian",
+      "class": "omission",
+      "peak_incoming_binding": 0.0772,
+      "classified_omission": true,
+      "correct": true
+    }
+  ],
+  "romanization_note": "The nine Chinese source tokens are given in toneless pinyin for ASCII portability (matching main-text Figure 1B and Section 3.2); original CJK tokens are in TsinghuaAligner pair 18862."
+}

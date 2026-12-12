@@ -1,0 +1,38 @@
+{
+  "model": "gemma4",
+  "n_cases": 265,
+  "paired_median": 0.009701603701558453,
+  "paired_ci_lo": 0.006081839949429041,
+  "paired_ci_hi": 0.015741830435362272,
+  "paired_sign_test_p": 3.817332330714216e-08,
+  "paired_n_ties": 4,
+  "real_median": 0.020222940293565,
+  "real_ci_lo": 0.015466220312272495,
+  "real_ci_hi": 0.02488093721638657,
+  "sham_median": 0.0013035261976842016,
+  "sham_ci_lo": 0.0003160557810371334,
+  "sham_ci_hi": 0.002681510722354216,
+  "sham_ci_contains_zero": false,
+  "mechanical_excluded": true,
+  "n_boot": 400,
+  "seed": 42,
+  "exclusions": {
+    "word_untracked": 33,
+    "capture_failed": 2
+  },
+  "match_summary": {
+    "median_tok_len_gap": 0.0,
+    "median_pos_gap": 1.0,
+    "median_n_candidates": 15.0
+  },
+  "params": {
+    "subset": 300,
+    "seed": 42,
+    "n_boot": 400,
+    "omission_mode": "strict",
+    "head_reduction": "sum",
+    "seq_len_cap": 128,
+    "precision": "auto",
+    "rule_frozen": "2026-07-15"
+  }
+}

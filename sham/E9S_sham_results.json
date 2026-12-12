@@ -1,0 +1,90 @@
+{
+  "gptoss": {
+    "n_cases": 264,
+    "paired_median": 0.0039878568179452095,
+    "paired_ci_lo": 0.0013597931846806475,
+    "paired_ci_hi": 0.007866084328280662,
+    "paired_sign_test_p": 6.922957863406567e-08,
+    "paired_n_ties": 5,
+    "real_median": 0.0022650777377593093,
+    "real_ci_lo": 0.0013483148982420673,
+    "real_ci_hi": 0.004411822408820374,
+    "sham_median": 8.779163188601946e-05,
+    "sham_ci_lo": -7.919389904626692e-05,
+    "sham_ci_hi": 0.0005662327065539826,
+    "sham_ci_contains_zero": true,
+    "mechanical_excluded": true,
+    "exclusions": {
+      "word_untracked": 33,
+      "capture_failed": 3
+    }
+  },
+  "gemma4": {
+    "n_cases": 265,
+    "paired_median": 0.009701603701558453,
+    "paired_ci_lo": 0.006081839949429041,
+    "paired_ci_hi": 0.015741830435362272,
+    "paired_sign_test_p": 3.817332330714216e-08,
+    "paired_n_ties": 4,
+    "real_median": 0.020222940293565,
+    "real_ci_lo": 0.015466220312272495,
+    "real_ci_hi": 0.02488093721638657,
+    "sham_median": 0.0013035261976842016,
+    "sham_ci_lo": 0.0003160557810371334,
+    "sham_ci_hi": 0.002681510722354216,
+    "sham_ci_contains_zero": false,
+    "mechanical_excluded": true,
+    "exclusions": {
+      "word_untracked": 33,
+      "capture_failed": 2
+    }
+  },
+  "qwen3": {
+    "n_cases": 261,
+    "paired_median": 0.0014336751461068997,
+    "paired_ci_lo": 0.00013052666064375384,
+    "paired_ci_hi": 0.0029474057772368124,
+    "paired_sign_test_p": 0.005377374420909966,
+    "paired_n_ties": 10,
+    "real_median": 0.002142871058353535,
+    "real_ci_lo": 0.0011715314415640943,
+    "real_ci_hi": 0.0038488110685699906,
+    "sham_median": 0.0001730477333140648,
+    "sham_ci_lo": -9.402570982798564e-05,
+    "sham_ci_hi": 0.0006459708589996449,
+    "sham_ci_contains_zero": true,
+    "mechanical_excluded": true,
+    "exclusions": {
+      "word_untracked": 32,
+      "capture_failed": 7
+    }
+  },
+  "phi": {
+    "n_cases": 230,
+    "paired_median": 0.0,
+    "paired_ci_lo": 0.0,
+    "paired_ci_hi": 0.0001779311914950222,
+    "paired_sign_test_p": 0.776837706894034,
+    "paired_n_ties": 31,
+    "real_median": 0.0004310219813980498,
+    "real_ci_lo": 0.0,
+    "real_ci_hi": 0.0012780995974981378,
+    "sham_median": 0.0,
+    "sham_ci_lo": 0.0,
+    "sham_ci_hi": 0.000400282491310475,
+    "sham_ci_contains_zero": true,
+    "mechanical_excluded": false,
+    "exclusions": {
+      "capture_failed": 41,
+      "word_untracked": 29
+    }
+  },
+  "_meta": {
+    "rule_frozen": "2026-07-15",
+    "run_received": "2026-07-16",
+    "seed": 42,
+    "n_boot": 400,
+    "subset": 300,
+    "note": "E9-S matched sham-deletion control; paired primary: median(d_real - d_sham) bootstrap 95% CI above 0."
+  }
+}

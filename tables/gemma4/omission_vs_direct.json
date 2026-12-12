@@ -1,0 +1,12 @@
+{
+  "direct_global": 0.007577507600118228,
+  "omission_global": 0.004601698125666207,
+  "direct_over_omission": 1.6466763775429534,
+  "n_cells": 3594,
+  "spearman_direct_vs_omission": 0.36662996621329613,
+  "n_binding_experts": 899,
+  "binding_experts_mean_lift_omission": 1.1111911954810187,
+  "binding_lift_omission_ci_lo": 1.0726028212783145,
+  "binding_lift_omission_ci_hi": 1.1565660635176498,
+  "hypothesis_supported": false
+}

@@ -1,0 +1,73 @@
+{
+  "gptoss": {
+    "auc_attention": 0.7915462801456766,
+    "auc_joint_oof": 0.7444854501742484,
+    "delta_auc_attn_minus_joint": 0.04706082997142824,
+    "ci_lo": 0.03768598102059357,
+    "ci_hi": 0.05749386321963407,
+    "significant": true,
+    "n_joined": 17709,
+    "freq_repro_delta": 0.09757450885271945,
+    "gate1_status": "ok",
+    "gate2_status": "skipped",
+    "constant_features": [
+      "is_function"
+    ],
+    "tokenizer_source": null
+  },
+  "gemma4": {
+    "auc_attention": 0.7891595450850619,
+    "auc_joint_oof": 0.7436553241131773,
+    "delta_auc_attn_minus_joint": 0.04550422097188467,
+    "ci_lo": 0.03467339964656101,
+    "ci_hi": 0.0567089130864174,
+    "significant": true,
+    "n_joined": 17931,
+    "freq_repro_delta": 0.09732105808005331,
+    "gate1_status": "ok",
+    "gate2_status": "skipped",
+    "constant_features": [
+      "is_function"
+    ],
+    "tokenizer_source": null
+  },
+  "qwen3": {
+    "auc_attention": 0.7196431400164955,
+    "auc_joint_oof": 0.7436333910889921,
+    "delta_auc_attn_minus_joint": -0.023990251072496527,
+    "ci_lo": -0.03714372652326431,
+    "ci_hi": -0.010431361970830997,
+    "significant": false,
+    "n_joined": 17044,
+    "freq_repro_delta": 0.023000880597533357,
+    "gate1_status": "ok",
+    "gate2_status": "skipped",
+    "constant_features": [
+      "is_function"
+    ],
+    "tokenizer_source": null
+  },
+  "phi": {
+    "auc_attention": 0.7169421912236058,
+    "auc_joint_oof": 0.7475549979922971,
+    "delta_auc_attn_minus_joint": -0.03061280676869127,
+    "ci_lo": -0.043232103782283454,
+    "ci_hi": -0.02003587639641873,
+    "significant": false,
+    "n_joined": 12629,
+    "freq_repro_delta": 0.023681375763580426,
+    "gate1_status": "ok",
+    "gate2_status": "ok",
+    "constant_features": [
+      "is_function"
+    ],
+    "tokenizer_source": "HF cache (offline)"
+  },
+  "_meta": {
+    "protocol_frozen": "2026-07-16",
+    "results_received": "2026-07-17",
+    "tier": "post-hoc",
+    "note": "E8-B joint lexical baseline: freq/char_len/n_subwords/rel_pos/sent_len/is_function/coarse-POS; LR(C=1) GroupKFold-by-pair OOF; paired dAUC(attention-joint) via the pipeline cluster bootstrap. Attention ahead in gptoss/gemma4, edged out in qwen3/phi.",
+    "d6_reproduction_note": "freq deltas reproduce published D6 (+0.098/+0.097/+0.023/+0.024) in all four; gate2 label 'skipped' on three runs only reflects a missing --published-dir, not a mismatch."
+  }
+}

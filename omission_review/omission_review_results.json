@@ -1,0 +1,37 @@
+{
+  "tier": "post_hoc",
+  "sheet_generated": "2026-07-25",
+  "adjudication_returned": "2026-07-28",
+  "seed": 20260717,
+  "population_one_to_zero_words": 5706,
+  "population_selected_pairs": 1492,
+  "sampled": 250,
+  "adjudicated": 249,
+  "excluded": 1,
+  "excluded_item": {
+    "idx": 133,
+    "pair_id": 21611,
+    "src_word_id": 11,
+    "reason": "corrupted sentence pair (source and target contradict)",
+    "annotator_note": "Wrong original sentence?"
+  },
+  "aligner_miss": 17,
+  "confirmed_one_to_zero": 232,
+  "aligner_miss_rate": 0.0683,
+  "aligner_miss_rate_wilson95": [
+    0.0431,
+    0.1066
+  ],
+  "confirmed_rate": 0.9317,
+  "confirmed_rate_wilson95": [
+    0.8934,
+    0.9569
+  ],
+  "segmentation_note_items": 5,
+  "verdict_scheme": "binary: aligner_miss / one-to-zero (five-way palette shipped; collapsed to the construct-relevant binary)",
+  "corpus_text_note": "To avoid redistributing third-party corpus sentences, raw review sheets quoting Chinese sentences are omitted and can be regenerated from the public TsinghuaAligner corpus via make_review_sheet.py and sampling_manifest.json; adjudication verdicts are retained in omission_review_verdicts.tsv, keyed by pair and word ids, with CJK spans in notes replaced by '[zh]'.",
+  "source_files": [
+    "omission_review_verdicts.tsv",
+    "sampling_manifest.json"
+  ]
+}

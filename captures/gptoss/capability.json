@@ -1,0 +1,63 @@
+{
+  "model_key": "gptoss",
+  "hf_id": "openai/gpt-oss-20b",
+  "n_layers": 24,
+  "n_softmax_attn_layers": 24,
+  "n_moe_layers": 24,
+  "n_analysable_layers": 24,
+  "analysable_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "n_experts": 32,
+  "top_k": 4,
+  "has_attention_sink": true,
+  "feasibility": "USABLE (good): 24/24 layers analysable, 32 experts top-4. Attention sink present: per-token attention will not sum to 1; the pipeline uses the empirical row-sum as the denominator.",
+  "compute": {
+    "device": "cuda",
+    "precision": "native",
+    "dtype": "bfloat16",
+    "source": "modelscope"
+  },
+  "runtime_estimate": {
+    "per_forward_s": [
+      0.24,
+      0.62
+    ],
+    "load_s": [
+      10,
+      28
+    ],
+    "capture_s": [
+      366,
+      936
+    ],
+    "total_min": [
+      6.3,
+      16.1
+    ],
+    "assumes": "not benchmarked; depends on disk/PyTorch/seq-len/GPU"
+  }
+}

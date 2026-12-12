@@ -1,0 +1,251 @@
+idx	pair_id	src_word_id	n_gold_links	verdict	note
+1	175	4	0	one-to-zero	
+2	175	20	0	one-to-zero	
+3	177	16	0	one-to-zero	
+4	395	14	0	one-to-zero	
+5	596	7	0	one-to-zero	
+6	753	18	0	one-to-zero	
+7	774	0	0	one-to-zero	
+8	1070	3	0	one-to-zero	[zh] segmentation error: is one word, Spur
+9	1074	2	0	one-to-zero	
+10	1200	10	0	one-to-zero	
+11	1432	3	0	one-to-zero	
+12	1493	6	0	one-to-zero	
+13	1533	30	0	one-to-zero	
+14	2001	10	0	one-to-zero	
+15	2020	27	0	one-to-zero	
+16	2055	28	0	one-to-zero	
+17	2398	30	0	one-to-zero	
+18	2723	8	0	aligner_miss	are
+19	2843	22	0	one-to-zero	
+20	2849	6	0	one-to-zero	
+21	2941	7	0	one-to-zero	
+22	3040	7	0	one-to-zero	
+23	3252	20	0	one-to-zero	
+24	3286	16	0	aligner_miss	describes
+25	3305	24	0	one-to-zero	
+26	3332	2	0	one-to-zero	
+27	3396	0	0	one-to-zero	
+28	3621	2	0	one-to-zero	
+29	3626	15	0	one-to-zero	
+30	3706	3	0	one-to-zero	
+31	3706	10	0	one-to-zero	
+32	3758	12	0	one-to-zero	
+33	3900	38	0	one-to-zero	
+34	3907	9	0	one-to-zero	
+35	4064	1	0	one-to-zero	
+36	4173	15	0	one-to-zero	
+37	4439	15	0	one-to-zero	
+38	4730	34	0	one-to-zero	
+39	4857	3	0	one-to-zero	
+40	4976	0	0	one-to-zero	
+41	4976	19	0	one-to-zero	
+42	5173	7	0	one-to-zero	
+43	5287	2	0	one-to-zero	
+44	5378	4	0	one-to-zero	
+45	5384	5	0	one-to-zero	
+46	5696	6	0	one-to-zero	
+47	5796	2	0	one-to-zero	
+48	5904	16	0	one-to-zero	
+49	6350	0	0	one-to-zero	
+50	6791	5	0	one-to-zero	
+51	6834	11	0	one-to-zero	[zh] segmentation error: is one word, Lexington
+52	6834	13	0	one-to-zero	
+53	7115	13	0	one-to-zero	
+54	7339	12	0	one-to-zero	
+55	7653	11	0	one-to-zero	
+56	7807	35	0	one-to-zero	
+57	7981	1	0	one-to-zero	
+58	8217	10	0	one-to-zero	
+59	8410	38	0	one-to-zero	
+60	8914	3	0	one-to-zero	
+61	8914	7	0	one-to-zero	
+62	9285	20	0	one-to-zero	
+63	9481	1	0	one-to-zero	
+64	9728	4	0	one-to-zero	
+65	9744	1	0	one-to-zero	
+66	9744	24	0	one-to-zero	
+67	9744	25	0	one-to-zero	
+68	9876	7	0	one-to-zero	
+69	9877	0	0	one-to-zero	
+70	9992	3	0	one-to-zero	
+71	10625	6	0	one-to-zero	
+72	10680	20	0	one-to-zero	
+73	10680	21	0	one-to-zero	
+74	10789	6	0	aligner_miss	on
+75	10801	20	0	one-to-zero	
+76	10827	29	0	one-to-zero	
+77	10892	7	0	aligner_miss	from
+78	10909	21	0	one-to-zero	
+79	10933	18	0	aligner_miss	scenario
+80	11025	3	0	aligner_miss	Facebook ’s website
+81	11025	18	0	one-to-zero	
+82	11165	33	0	one-to-zero	
+83	11244	12	0	one-to-zero	
+84	11250	22	0	one-to-zero	
+85	11282	1	0	one-to-zero	
+86	11343	43	0	one-to-zero	
+87	11487	33	0	one-to-zero	
+88	11523	8	0	one-to-zero	
+89	11784	7	0	one-to-zero	
+90	12013	7	0	one-to-zero	
+91	12013	10	0	one-to-zero	
+92	12214	18	0	one-to-zero	
+93	12214	21	0	one-to-zero	
+94	12310	18	0	one-to-zero	
+95	12444	5	0	one-to-zero	
+96	12552	13	0	one-to-zero	
+97	12878	14	0	one-to-zero	
+98	12878	20	0	one-to-zero	
+99	13005	1	0	one-to-zero	
+100	13074	32	0	one-to-zero	
+101	13928	43	0	one-to-zero	
+102	14057	50	0	one-to-zero	
+103	14793	63	0	one-to-zero	
+104	14844	1	0	one-to-zero	
+105	14892	3	0	one-to-zero	
+106	14892	10	0	one-to-zero	
+107	14920	10	0	one-to-zero	
+108	14953	21	0	one-to-zero	
+109	15907	3	0	one-to-zero	
+110	16616	13	0	one-to-zero	
+111	17679	50	0	one-to-zero	
+112	18138	7	0	aligner_miss	floor
+113	18171	18	0	one-to-zero	
+114	18183	11	0	one-to-zero	
+115	18183	41	0	one-to-zero	[zh] segmentation error: is one word, energy
+116	18205	1	0	aligner_miss	through
+117	18338	4	0	aligner_miss	planning
+118	18406	20	0	one-to-zero	
+119	18641	9	0	one-to-zero	
+120	18645	2	0	one-to-zero	
+121	18764	3	0	one-to-zero	
+122	19020	7	0	one-to-zero	
+123	19753	6	0	aligner_miss	something
+124	20005	1	0	one-to-zero	
+125	20131	7	0	one-to-zero	
+126	20348	14	0	one-to-zero	[zh] segmentation error: is one word, always
+127	20348	15	0	one-to-zero	[zh] segmentation error: is one word, always
+128	20905	4	0	one-to-zero	
+129	21182	10	0	one-to-zero	
+130	21220	9	0	aligner_miss	never
+131	21277	0	0	one-to-zero	
+132	21490	23	0	one-to-zero	
+133	21611	11	0	NA	Wrong original sentence?
+134	21840	18	0	one-to-zero	
+135	21893	10	0	one-to-zero	
+136	21904	11	0	one-to-zero	
+137	22146	9	0	one-to-zero	
+138	22320	2	0	one-to-zero	
+139	22757	5	0	one-to-zero	
+140	23824	19	0	one-to-zero	
+141	24048	17	0	one-to-zero	
+142	24342	5	0	one-to-zero	
+143	24365	13	0	one-to-zero	
+144	24365	25	0	one-to-zero	
+145	24365	29	0	one-to-zero	
+146	24740	0	0	one-to-zero	
+147	24958	2	0	one-to-zero	
+148	24958	7	0	one-to-zero	
+149	24976	12	0	one-to-zero	
+150	25348	24	0	one-to-zero	
+151	25399	13	0	one-to-zero	
+152	25399	32	0	one-to-zero	
+153	25465	3	0	one-to-zero	
+154	25465	20	0	one-to-zero	
+155	25465	71	0	one-to-zero	
+156	25597	2	0	one-to-zero	
+157	25811	17	0	one-to-zero	
+158	26146	4	0	one-to-zero	
+159	26146	5	0	one-to-zero	
+160	26165	12	0	one-to-zero	
+161	26191	5	0	one-to-zero	
+162	26329	8	0	one-to-zero	
+163	26355	4	0	aligner_miss	in
+164	26378	16	0	one-to-zero	
+165	26484	11	0	one-to-zero	
+166	27226	3	0	one-to-zero	
+167	27394	29	0	one-to-zero	
+168	27855	29	0	one-to-zero	
+169	27876	14	0	one-to-zero	
+170	27876	19	0	one-to-zero	
+171	27991	1	0	one-to-zero	
+172	27991	13	0	one-to-zero	
+173	28080	1	0	one-to-zero	
+174	28240	7	0	one-to-zero	
+175	28522	17	0	one-to-zero	
+176	28826	12	0	one-to-zero	
+177	28967	1	0	one-to-zero	
+178	29066	17	0	one-to-zero	
+179	29250	16	0	one-to-zero	
+180	29263	4	0	one-to-zero	
+181	29650	20	0	one-to-zero	
+182	30014	15	0	one-to-zero	
+183	30018	8	0	one-to-zero	
+184	30198	9	0	one-to-zero	
+185	30467	7	0	one-to-zero	
+186	30467	16	0	one-to-zero	
+187	30610	1	0	one-to-zero	
+188	30620	12	0	one-to-zero	
+189	30684	29	0	one-to-zero	
+190	30835	23	0	one-to-zero	
+191	31117	17	0	one-to-zero	
+192	31146	32	0	one-to-zero	
+193	31299	12	0	one-to-zero	
+194	31299	34	0	one-to-zero	
+195	31308	31	0	one-to-zero	
+196	31440	7	0	one-to-zero	
+197	31780	44	0	aligner_miss	in
+198	32162	16	0	one-to-zero	
+199	32315	16	0	one-to-zero	
+200	32389	22	0	one-to-zero	
+201	32389	25	0	one-to-zero	
+202	32690	4	0	one-to-zero	
+203	32734	17	0	one-to-zero	
+204	33012	7	0	one-to-zero	
+205	33408	26	0	one-to-zero	
+206	33510	0	0	one-to-zero	
+207	33510	1	0	one-to-zero	
+208	33562	2	0	one-to-zero	
+209	33764	18	0	one-to-zero	
+210	33948	31	0	one-to-zero	
+211	33977	13	0	one-to-zero	
+212	33977	19	0	one-to-zero	
+213	34487	1	0	one-to-zero	
+214	34524	18	0	one-to-zero	
+215	34816	8	0	one-to-zero	
+216	34984	10	0	one-to-zero	
+217	35015	2	0	one-to-zero	
+218	35113	3	0	one-to-zero	
+219	35113	11	0	one-to-zero	
+220	35454	27	0	one-to-zero	
+221	35502	10	0	one-to-zero	
+222	35566	13	0	aligner_miss	to
+223	35752	18	0	one-to-zero	
+224	36049	16	0	aligner_miss	would
+225	36049	17	0	one-to-zero	
+226	36268	4	0	one-to-zero	
+227	36384	11	0	one-to-zero	
+228	36384	17	0	one-to-zero	
+229	36431	8	0	one-to-zero	
+230	36517	17	0	one-to-zero	
+231	36517	18	0	one-to-zero	
+232	36715	6	0	one-to-zero	
+233	37496	7	0	one-to-zero	
+234	37744	14	0	one-to-zero	
+235	37900	0	0	one-to-zero	
+236	38054	6	0	one-to-zero	
+237	38178	13	0	one-to-zero	
+238	38951	30	0	one-to-zero	
+239	39080	9	0	one-to-zero	
+240	39299	6	0	one-to-zero	
+241	39423	0	0	one-to-zero	
+242	39458	12	0	one-to-zero	
+243	39522	7	0	one-to-zero	
+244	40022	10	0	one-to-zero	
+245	40131	5	0	one-to-zero	
+246	40131	38	0	one-to-zero	
+247	40239	7	0	one-to-zero	
+248	40275	9	0	one-to-zero	
+249	40626	11	0	aligner_miss	it
+250	40711	19	0	aligner_miss	•

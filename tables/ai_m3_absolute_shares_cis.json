@@ -1,0 +1,250 @@
+{
+  "gptoss": {
+    "n_pairs": 1483,
+    "sha256_verified": 1483,
+    "sha256_mismatch": 0,
+    "sha256_unlisted": 0,
+    "point": {
+      "aligned_share": 0.05623895684728686,
+      "random_span_share": 0.016490038153357228,
+      "positional_share": 0.030568815596247932,
+      "aligned_over_random": 3.410480698968977,
+      "aligned_over_positional": 1.8397492918956835
+    },
+    "max_abs_diff_vs_controls_json": {
+      "aligned": 0.0,
+      "random": 0.0,
+      "positional": 3.469446951953614e-18
+    },
+    "boot_400_seed42": {
+      "aligned_share_ci": [
+        0.05536729638926655,
+        0.057017754798672174
+      ],
+      "random_span_share_ci": [
+        0.015995475068035912,
+        0.017005971793804472
+      ],
+      "positional_share_ci": [
+        0.029666211475037986,
+        0.031420706309490766
+      ],
+      "aligned_over_random_ci": [
+        3.3251670935227713,
+        3.4924276922474866
+      ],
+      "aligned_over_positional_ci": [
+        1.8003001583606582,
+        1.880551456216532
+      ]
+    },
+    "boot_2000_seed42": {
+      "aligned_share_ci": [
+        0.05544570664379587,
+        0.0570860498950341
+      ],
+      "random_span_share_ci": [
+        0.01599507762604523,
+        0.017035153345808504
+      ],
+      "positional_share_ci": [
+        0.029650673723162716,
+        0.03151065800181072
+      ],
+      "aligned_over_random_ci": [
+        3.32768896069792,
+        3.4896180937911625
+      ],
+      "aligned_over_positional_ci": [
+        1.7989503727645932,
+        1.8844002298736955
+      ]
+    }
+  },
+  "gemma4": {
+    "n_pairs": 1488,
+    "sha256_verified": 1488,
+    "sha256_mismatch": 0,
+    "sha256_unlisted": 0,
+    "point": {
+      "aligned_share": 0.02799770723744857,
+      "random_span_share": 0.009229036488161061,
+      "positional_share": 0.015802023524064627,
+      "aligned_over_random": 3.033654409467751,
+      "aligned_over_positional": 1.7717798733061845
+    },
+    "max_abs_diff_vs_controls_json": {
+      "aligned": 0.0,
+      "random": 0.0,
+      "positional": 0.0
+    },
+    "boot_400_seed42": {
+      "aligned_share_ci": [
+        0.027314589481523495,
+        0.02866625603738208
+      ],
+      "random_span_share_ci": [
+        0.008920943672940732,
+        0.00958239829259938
+      ],
+      "positional_share_ci": [
+        0.015096533464632335,
+        0.016482006021579457
+      ],
+      "aligned_over_random_ci": [
+        2.9596735716509435,
+        3.1079094571496686
+      ],
+      "aligned_over_positional_ci": [
+        1.7221955661625212,
+        1.8297908103843705
+      ]
+    },
+    "boot_2000_seed42": {
+      "aligned_share_ci": [
+        0.027287131708433457,
+        0.028719902446780188
+      ],
+      "random_span_share_ci": [
+        0.008868920605209194,
+        0.009638943412147077
+      ],
+      "positional_share_ci": [
+        0.015102540122274537,
+        0.016545773533418972
+      ],
+      "aligned_over_random_ci": [
+        2.948966760281842,
+        3.1157728597731453
+      ],
+      "aligned_over_positional_ci": [
+        1.722131089541889,
+        1.8249612528162724
+      ]
+    }
+  },
+  "qwen3": {
+    "n_pairs": 1462,
+    "sha256_verified": 1462,
+    "sha256_mismatch": 0,
+    "sha256_unlisted": 0,
+    "point": {
+      "aligned_share": 0.025167094860855516,
+      "random_span_share": 0.009104948142969181,
+      "positional_share": 0.01466336663858927,
+      "aligned_over_random": 2.7641118286093134,
+      "aligned_over_positional": 1.7163244622571059
+    },
+    "max_abs_diff_vs_controls_json": {
+      "aligned": 0.0,
+      "random": 0.0,
+      "positional": 0.0
+    },
+    "boot_400_seed42": {
+      "aligned_share_ci": [
+        0.024757495160956457,
+        0.025562367965889194
+      ],
+      "random_span_share_ci": [
+        0.008870738382394015,
+        0.009337086213365344
+      ],
+      "positional_share_ci": [
+        0.014231150043561411,
+        0.015064540855249269
+      ],
+      "aligned_over_random_ci": [
+        2.7133225846394877,
+        2.813387696333017
+      ],
+      "aligned_over_positional_ci": [
+        1.6799241773898914,
+        1.7557394129215187
+      ]
+    },
+    "boot_2000_seed42": {
+      "aligned_share_ci": [
+        0.024795430277884032,
+        0.025538425337931357
+      ],
+      "random_span_share_ci": [
+        0.008873753300436415,
+        0.009356715546214953
+      ],
+      "positional_share_ci": [
+        0.014246468639795623,
+        0.015107184359880586
+      ],
+      "aligned_over_random_ci": [
+        2.7054797030030198,
+        2.8183559612443716
+      ],
+      "aligned_over_positional_ci": [
+        1.675120129655586,
+        1.7579708600335113
+      ]
+    }
+  },
+  "phi": {
+    "n_pairs": 1258,
+    "sha256_verified": 1258,
+    "sha256_mismatch": 0,
+    "sha256_unlisted": 0,
+    "point": {
+      "aligned_share": 0.021555388730760447,
+      "random_span_share": 0.01190395876788483,
+      "positional_share": 0.01584734283997021,
+      "aligned_over_random": 1.81077481458637,
+      "aligned_over_positional": 1.360189461945216
+    },
+    "max_abs_diff_vs_controls_json": {
+      "aligned": 0.0,
+      "random": 0.0,
+      "positional": 0.0
+    },
+    "boot_400_seed42": {
+      "aligned_share_ci": [
+        0.021070359810440923,
+        0.02213085081729392
+      ],
+      "random_span_share_ci": [
+        0.011558372091920396,
+        0.012323576361106958
+      ],
+      "positional_share_ci": [
+        0.015348228105169634,
+        0.016489950539330344
+      ],
+      "aligned_over_random_ci": [
+        1.7685513483791757,
+        1.8570241829893566
+      ],
+      "aligned_over_positional_ci": [
+        1.325937728863312,
+        1.3905004287804257
+      ]
+    },
+    "boot_2000_seed42": {
+      "aligned_share_ci": [
+        0.021066026056533217,
+        0.022088388575424348
+      ],
+      "random_span_share_ci": [
+        0.011555212444649252,
+        0.01228440130092092
+      ],
+      "positional_share_ci": [
+        0.015345811131868338,
+        0.01644793652186281
+      ],
+      "aligned_over_random_ci": [
+        1.7687332601686174,
+        1.8533767144169813
+      ],
+      "aligned_over_positional_ci": [
+        1.3281399972014074,
+        1.391732251987519
+      ]
+    }
+  }
+}

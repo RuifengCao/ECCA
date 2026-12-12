@@ -1,0 +1,19 @@
+{
+  "n_cases": 261,
+  "mean_binding_drop": 0.008045423394700987,
+  "median_binding_drop": 0.0022143201061907425,
+  "frac_dropped": 0.6283524904214559,
+  "median_ci_lo": 0.0012618254432233966,
+  "median_ci_hi": 0.003976830970944052,
+  "frac_ci_lo": 0.5747126436781609,
+  "frac_ci_hi": 0.685823754789272,
+  "sign_test_p": 6.252089653533128e-07,
+  "n_ties": 12,
+  "supported": true,
+  "n_boot": 400,
+  "seed": 42,
+  "n_requested": 300,
+  "n_planned": 300,
+  "n_capture_failed": 7,
+  "n_word_untracked": 32
+}

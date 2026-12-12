@@ -1,0 +1,87 @@
+{
+  "model_key": "qwen3",
+  "hf_id": "Qwen/Qwen3-30B-A3B",
+  "n_layers": 48,
+  "n_softmax_attn_layers": 48,
+  "n_moe_layers": 48,
+  "n_analysable_layers": 48,
+  "analysable_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "n_experts": 128,
+  "top_k": 8,
+  "has_attention_sink": false,
+  "feasibility": "USABLE (good): 48/48 layers analysable, 128 experts top-8.",
+  "compute": {
+    "device": "cuda",
+    "precision": "4bit",
+    "dtype": "bfloat16",
+    "source": "modelscope"
+  },
+  "runtime_estimate": {
+    "per_forward_s": [
+      0.39,
+      0.87
+    ],
+    "load_s": [
+      25,
+      102
+    ],
+    "capture_s": [
+      580,
+      1302
+    ],
+    "total_min": [
+      10.1,
+      23.4
+    ],
+    "assumes": "not benchmarked; depends on disk/PyTorch/seq-len/GPU"
+  }
+}

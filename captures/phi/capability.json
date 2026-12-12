@@ -1,0 +1,71 @@
+{
+  "model_key": "phi",
+  "hf_id": "microsoft/Phi-3.5-MoE-instruct",
+  "n_layers": 32,
+  "n_softmax_attn_layers": 32,
+  "n_moe_layers": 32,
+  "n_analysable_layers": 32,
+  "analysable_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "n_experts": 16,
+  "top_k": 2,
+  "has_attention_sink": false,
+  "feasibility": "USABLE (good): 32/32 layers analysable, 16 experts top-2.",
+  "compute": {
+    "device": "cuda",
+    "precision": "4bit",
+    "dtype": "bfloat16",
+    "source": "modelscope"
+  },
+  "runtime_estimate": {
+    "per_forward_s": [
+      0.53,
+      1.24
+    ],
+    "load_s": [
+      26,
+      107
+    ],
+    "capture_s": [
+      792,
+      1860
+    ],
+    "total_min": [
+      13.6,
+      32.8
+    ],
+    "assumes": "not benchmarked; depends on disk/PyTorch/seq-len/GPU"
+  }
+}

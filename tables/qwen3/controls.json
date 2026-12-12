@@ -1,0 +1,24 @@
+{
+  "random_span": {
+    "aligned_share": 0.025167094860855516,
+    "random_span_share": 0.009104948142969181,
+    "aligned_over_random": 2.7641118286093134
+  },
+  "positional": {
+    "aligned_share": 0.025167094860855516,
+    "positional_share": 0.01466336663858927,
+    "aligned_over_positional": 1.7163244622571059
+  },
+  "permutation": {
+    "observed_max_lift": 6.473507711960028,
+    "null_mean": 3.4467366185701542,
+    "null_p": 0.004975124378109453,
+    "n_perm": 200
+  },
+  "count_lift_spearman": {
+    "spearman_rho": -0.1186111390877331,
+    "n": 4937
+  },
+  "n_cells_tested": 4937,
+  "n_significant_bh_fdr": 3372
+}

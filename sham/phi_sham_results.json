@@ -1,0 +1,38 @@
+{
+  "model": "phi",
+  "n_cases": 230,
+  "paired_median": 0.0,
+  "paired_ci_lo": 0.0,
+  "paired_ci_hi": 0.0001779311914950222,
+  "paired_sign_test_p": 0.776837706894034,
+  "paired_n_ties": 31,
+  "real_median": 0.0004310219813980498,
+  "real_ci_lo": 0.0,
+  "real_ci_hi": 0.0012780995974981378,
+  "sham_median": 0.0,
+  "sham_ci_lo": 0.0,
+  "sham_ci_hi": 0.000400282491310475,
+  "sham_ci_contains_zero": true,
+  "mechanical_excluded": false,
+  "n_boot": 400,
+  "seed": 42,
+  "exclusions": {
+    "capture_failed": 41,
+    "word_untracked": 29
+  },
+  "match_summary": {
+    "median_tok_len_gap": 0.0,
+    "median_pos_gap": 1.0,
+    "median_n_candidates": 14.0
+  },
+  "params": {
+    "subset": 300,
+    "seed": 42,
+    "n_boot": 400,
+    "omission_mode": "strict",
+    "head_reduction": "sum",
+    "seq_len_cap": 128,
+    "precision": "auto",
+    "rule_frozen": "2026-07-15"
+  }
+}
