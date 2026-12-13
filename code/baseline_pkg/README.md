@@ -42,7 +42,7 @@ package warns loudly and marks the output accordingly.
 ## Usage
 
 ```bash
-pip install -r requirements.txt          # numpy, scikit-learn, jieba
+pip install -r requirements.txt          # numpy, scikit-learn==1.9.0, jieba
 
 python run_baseline.py \
     --model gptoss \

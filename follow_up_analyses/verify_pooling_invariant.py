@@ -48,21 +48,30 @@ def _load_npz_obj(z) -> dict:
 def iter_model_captures(captures_root: str, model: str) -> Iterator[dict]:
     mdir = os.path.join(captures_root, model)
     zpath = os.path.join(captures_root, f"captures_{model}.zip")
+    dir_fns = []
     if os.path.isdir(mdir):
-        fns = [f for f in os.listdir(mdir) if f.startswith("pair_") and f.endswith(".npz")]
-        fns.sort(key=lambda s: int("".join(ch for ch in s if ch.isdigit()) or 0))
-        for fn in fns:
+        dir_fns = [f for f in os.listdir(mdir) if f.startswith("pair_") and f.endswith(".npz")]
+    if dir_fns:
+        dir_fns.sort(key=lambda s: int("".join(ch for ch in s if ch.isdigit()) or 0))
+        for fn in dir_fns:
             with np.load(os.path.join(mdir, fn), allow_pickle=False) as z:
                 yield _load_npz_obj(z)
     elif os.path.isfile(zpath):
         with zipfile.ZipFile(zpath) as zf:
             entries = [n for n in zf.namelist() if os.path.basename(n).startswith("pair_") and n.endswith(".npz")]
+            if not entries:
+                raise RuntimeError(
+                    f"Model '{model}': archive '{zpath}' contains no pair_*.npz capture files."
+                )
             entries.sort(key=lambda s: int("".join(ch for ch in os.path.basename(s) if ch.isdigit()) or 0))
             for n in entries:
                 with np.load(io.BytesIO(zf.read(n)), allow_pickle=False) as z:
                     yield _load_npz_obj(z)
     else:
-        raise FileNotFoundError(f"Neither {mdir} nor {zpath} exists")
+        raise FileNotFoundError(
+            f"Model '{model}': no pair_*.npz capture files found in '{mdir}' "
+            f"and no archive '{zpath}' found."
+        )
 
 
 def compute_model_residuals(captures_root: str, model: str) -> dict:
@@ -128,6 +137,14 @@ def compute_model_residuals(captures_root: str, model: str) -> dict:
                             sm = soft[st][(L, e)]
                             sm[0] += w * ct
                             sm[1] += w * st_mt
+
+    if n_pairs == 0:
+        raise RuntimeError(f"Model '{model}': no capture pairs loaded.")
+    for st in STREAMS:
+        if len(glob[st]) == 0:
+            raise RuntimeError(
+                f"Model '{model}': required stream '{st}' has no layers across {n_pairs} capture pairs."
+            )
 
     def max_rel_resid(cells, gl) -> Tuple[float, float]:
         num = defaultdict(float)

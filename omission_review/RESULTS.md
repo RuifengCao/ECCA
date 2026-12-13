@@ -21,14 +21,12 @@ and `sampling_manifest.json`. The complete adjudication is retained in
 The paper's one-to-zero label means only that the gold alignment records
 no target-side counterpart for a source word. "Unaligned" need not mean
 "untranslated": the annotation may simply have missed a link. This check
-quantifies how often that happens in the exact population the paper
-analyzes.
+quantifies how often that happens in a random sample of source words
+labelled 1:0 across the selected sentence pairs.
 
 ## Sample
 
-250 words drawn (seed 20260717) from the 5,706 one-to-zero words (legacy
-label: omission, strict mode) across the 1,492 selected pairs — the same
-population every table in the paper analyzes. `sampling_manifest.json`
+We sampled 250 of the 5,706 source words labelled 1:0 across the 1,492 selected sentence pairs (seed 20260717), before model-specific capture exclusions. `sampling_manifest.json`
 records the seed, the population and pair counts, and every sampled
 (pair_id, word_id); running `make_review_sheet.py` with `--n 250 --seed
 20260717` regenerates the identical sheet.

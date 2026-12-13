@@ -30,28 +30,45 @@ cases are the *same* pairs and words E9 used. The re-measured real-edit
 median therefore doubles as a **free consistency check** against the
 published E9 medians (2.3 / 19.6 / 2.2 / 0.4, ×10³).
 
-## Usage
+## Usage (Table 9, Panel B precision settings)
+
+Precision differs between the two panels of Table 9 for Gemma-4 and Qwen3:
+Gemma-4 and Qwen3 ran in **`bf16`** for **Panel B** (this matched sham-deletion
+control, each model launched in a fresh process on a 96 GB GPU) and in **`4-bit`**
+for **Panel A** (the initial counterpart-removal run). GPT-OSS-20B ran in `bf16`
+(using its native MXFP4 expert kernels) and Phi-3.5-MoE ran in `4-bit` in both
+panels.
+
+To reproduce **Table 9, Panel B** explicitly per model:
 
 ```bash
-# one model; same flags/environment as your E9 run
-python run_sham.py \
-    --model gptoss \
+# GPT-OSS-20B (bf16 with native MXFP4 kernels)
+python run_sham.py --model gptoss --precision bf16 \
     --align-dir /path/to/TsinghuaAlignmentEvalSet \
-    --output-dir outputs \
-    --moe-attn-dir /path/to/moe_attn
+    --output-dir outputs --moe-attn-dir /path/to/moe_attn
 
-# all four (sequentially)
-for m in gptoss gemma4 qwen3 phi; do
-    python run_sham.py --model $m --align-dir ... --output-dir outputs \
-        --moe-attn-dir ... ; done
+# Gemma-4-26B-A4B (bf16 in Panel B; Panel A used 4-bit)
+python run_sham.py --model gemma4 --precision bf16 \
+    --align-dir /path/to/TsinghuaAlignmentEvalSet \
+    --output-dir outputs --moe-attn-dir /path/to/moe_attn
+
+# Qwen3-30B-A3B (bf16 in Panel B; Panel A used 4-bit)
+python run_sham.py --model qwen3 --precision bf16 \
+    --align-dir /path/to/TsinghuaAlignmentEvalSet \
+    --output-dir outputs --moe-attn-dir /path/to/moe_attn
+
+# Phi-3.5-MoE (4-bit in both Panel A and Panel B)
+python run_sham.py --model phi --precision 4bit \
+    --align-dir /path/to/TsinghuaAlignmentEvalSet \
+    --output-dir outputs --moe-attn-dir /path/to/moe_attn
 ```
 
-Useful flags: `--device`, `--precision`, `--source`, `--model-cache-dir`,
-`--seq-len-cap`, `--dataset-version` — all passed through to the pipeline
-`Config` with the same defaults as `run.py`, so a plain invocation reproduces
-the E9 environment. `--subset` (default: the pipeline's
-`perturbation_subset`, 300) caps the number of cases; `--n-boot` (default
-400) sets the bootstrap.
+(When each model is run in a fresh process on a 96 GB GPU with ~94 GB free,
+`--precision auto` resolves to these same Panel B precisions.) Additional flags
+such as `--device`, `--source`, `--model-cache-dir`, `--seq-len-cap`, and
+`--dataset-version` are passed through to the pipeline `Config`. `--subset`
+(default: the pipeline's `perturbation_subset`, 300) caps the number of cases;
+`--n-boot` (default 400) sets the bootstrap.
 
 **Progress** is printed per case with percentage, elapsed time, and ETA (and
 is log-friendly: full lines every 10 cases when stdout is not a TTY).

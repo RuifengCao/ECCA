@@ -22,14 +22,17 @@ paper). No script depends on another.
   `T_e7_concentration.tex`.
 
 ## Usage
+Run all commands below from `code/figures_src/`:
 ```bash
+cd code/figures_src
+
 # Generate F2–F5 and T_e7_concentration.tex:
-python build_all.py --results . --out figures
+python build_all.py --results ../.. --out ../../figures
 
 # Separately generate E7_concentration_summary.csv (alongside T_e7_concentration.tex):
-python tab_e7_concentration.py --results . --out figures --write-csv
+python tab_e7_concentration.py --results ../.. --out ../../figures --write-csv
 
 # Or run one figure script individually:
-python fig_f5_threshold_sensitivity.py --results . --out figures
+python fig_f5_threshold_sensitivity.py --results ../.. --out ../../figures
 ```
 Python 3, numpy, matplotlib.
