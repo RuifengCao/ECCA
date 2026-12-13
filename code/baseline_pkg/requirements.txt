@@ -1,0 +1,5 @@
+# joint lexical baseline — CPU only, reads the E2 capture cache
+numpy>=1.24
+scikit-learn>=1.3
+jieba>=0.42          # coarse POS one-hots; skip with --no-pos
+# transformers is already in the pipeline env; only needed for --subwords

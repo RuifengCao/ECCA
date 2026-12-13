@@ -1,0 +1,86 @@
+{
+  "gptoss": {
+    "model": "gptoss",
+    "n_pairs": 1483,
+    "streams": {
+      "counterpart_1to1": {
+        "n_layers": 24,
+        "hard_max_rel_residual": 0.0,
+        "soft_max_rel_residual": 6.836693676342253e-10
+      },
+      "pooled_1to1": {
+        "n_layers": 24,
+        "hard_max_rel_residual": 1.5619300396321962e-16,
+        "soft_max_rel_residual": 2.902020577238691e-10
+      },
+      "one_to_zero_1to0": {
+        "n_layers": 24,
+        "hard_max_rel_residual": 1.127550804299187e-16,
+        "soft_max_rel_residual": 5.278576156050317e-10
+      }
+    }
+  },
+  "gemma4": {
+    "model": "gemma4",
+    "n_pairs": 1488,
+    "streams": {
+      "counterpart_1to1": {
+        "n_layers": 30,
+        "hard_max_rel_residual": 0.0,
+        "soft_max_rel_residual": 1.665582317952397e-09
+      },
+      "pooled_1to1": {
+        "n_layers": 30,
+        "hard_max_rel_residual": 1.7252921104131832e-16,
+        "soft_max_rel_residual": 5.464680303042905e-10
+      },
+      "one_to_zero_1to0": {
+        "n_layers": 30,
+        "hard_max_rel_residual": 0.0,
+        "soft_max_rel_residual": 6.808706174583317e-10
+      }
+    }
+  },
+  "qwen3": {
+    "model": "qwen3",
+    "n_pairs": 1462,
+    "streams": {
+      "counterpart_1to1": {
+        "n_layers": 48,
+        "hard_max_rel_residual": 0.0,
+        "soft_max_rel_residual": 8.177550367331878e-10
+      },
+      "pooled_1to1": {
+        "n_layers": 48,
+        "hard_max_rel_residual": 0.0,
+        "soft_max_rel_residual": 3.2720377741166377e-10
+      },
+      "one_to_zero_1to0": {
+        "n_layers": 48,
+        "hard_max_rel_residual": 0.0,
+        "soft_max_rel_residual": 5.674826543613891e-10
+      }
+    }
+  },
+  "phi": {
+    "model": "phi",
+    "n_pairs": 1258,
+    "streams": {
+      "counterpart_1to1": {
+        "n_layers": 32,
+        "hard_max_rel_residual": 0.0,
+        "soft_max_rel_residual": 1.405042092968742e-09
+      },
+      "pooled_1to1": {
+        "n_layers": 32,
+        "hard_max_rel_residual": 1.644872505551411e-16,
+        "soft_max_rel_residual": 1.1538201189952779e-09
+      },
+      "one_to_zero_1to0": {
+        "n_layers": 32,
+        "hard_max_rel_residual": 0.0,
+        "soft_max_rel_residual": 1.0344865391264974e-09
+      }
+    }
+  }
+}

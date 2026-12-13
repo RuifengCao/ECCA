@@ -47,12 +47,24 @@ def _profile(results: str, model: str) -> dict:
 
 
 def main() -> str:
-    args = fs.parse_args(__doc__)
+    import argparse
+    import csv
+
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--results", default=fs._DEFAULT_RESULTS,
+                    help="results dir containing tables/<model>/*.{json,csv}")
+    ap.add_argument("--out", default=f"{fs._DEFAULT_RESULTS}/figures",
+                    help="directory to write outputs into")
+    ap.add_argument("--write-csv", action="store_true",
+                    help="also write E7_concentration_summary.csv alongside T_e7_concentration.tex")
+    args = ap.parse_args()
     models = fs.available_models(args.results)
     lines = [r"\begin{tabular}{@{}lccccc@{}}", r"\toprule",
              r"Model & Gini & $p_{90}$ & max & $\%{>}1.5$ & dir/om\\", r"\midrule"]
+    profs = []
     for m in models:
         p = _profile(args.results, m)
+        profs.append((m, p))
         print(f"T-E7 {m}: n_cells={p['n_cells']} Gini={p['gini']:.2f} "
               f"p90={p['p90']:.2f} max={p['max']:.2f} %>1.5={p['pct15']:.1f} "
               f"dir/om={p['dir_om']:.2f}")
@@ -64,6 +76,17 @@ def main() -> str:
     with open(path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
     print(f"T-E7 -> {path}")
+    if args.write_csv:
+        cpath = f"{out}/E7_concentration_summary.csv"
+        with open(cpath, "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(["model", "gini", "p90", "max", "pct_gt_1p5",
+                        "dir_om", "n_cells"])
+            for m, p in profs:
+                w.writerow([m, f"{p['gini']:.4f}", f"{p['p90']:.4f}",
+                            f"{p['max']:.4f}", f"{p['pct15']:.2f}",
+                            f"{p['dir_om']:.4f}", p["n_cells"]])
+        print(f"T-E7 csv -> {cpath}")
     return path
 
 

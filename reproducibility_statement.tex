@@ -1,21 +1,50 @@
 \section*{Reproducibility Statement}
 
-All reported numbers can be traced to saved result files and reproduced
-from cached model captures using a PyTorch-independent analysis package
-comprising 19 modules and 163 offline self-tests. Every table in the
-paper reports results for all four models.
+All reported numbers in the paper trace directly to saved result files in
+the public supplementary repository (\url{https://github.com/RuifengCao/ECCA}),
+which releases all team-authored source code under the MIT License: the
+PyTorch-independent core analysis package (\texttt{code/moe\_attn.zip}, 19
+modules and 163 offline self-tests), the 19-feature joint lexical baseline
+(\texttt{code/baseline\_pkg/}, Table~5), the length- and position-matched
+sham-deletion control (\texttt{code/sham\_edit\_pkg/}, Table~9 Panel~B),
+the standalone figure and table scripts (\texttt{code/figures\_src/}), and
+the follow-up analysis scripts (\texttt{follow\_up\_analyses/}, covering
+Table~6, \S 4.2, \S 4.3, and the \S 3 pooling-invariant check). Every table
+in the paper reports results for all four evaluated models.
 
-The hypothesis, metric, four controls, and analysis code were fixed
-before model capture in experiment E5 of the timestamped plan. The
-counterpart-removal intervention followed a rule frozen in advance (E9,
-2026-07-05), with the matched sham specified separately before execution
-(E9-S, 2026-07-15). The protocol for the joint lexical baseline was
-likewise frozen in advance (E8-B, 2026-07-16). The unmet intervention
-criterion for Phi is reported in full, and all post-hoc analyses are
-clearly identified as such.
+The disengagement hypothesis, ECCA metric, four localization controls, and
+core analysis code were fixed before model capture in experiment E5 of the
+pre-specified internal analysis plan. The counterpart-removal intervention
+followed a rule frozen in advance (E9, 2026-07-05), with the matched sham
+control specified separately before execution (E9-S, 2026-07-15). The
+protocol for the joint lexical baseline was likewise frozen in advance
+(E8-B, 2026-07-16). The unmet intervention criterion for Phi is reported in
+full, and all post-hoc and follow-up analyses are clearly identified as
+such.
 
-This supplementary material includes the timestamped plan, a mapping
-between manuscript and code terminology, random seed 42, 400 bootstrap
-resamples, per-cell result tables, Supplementary Tables S1--S2 and
-Figures S1--S2, the manual fidelity check of sampled one-to-zero labels,
-and the per-word read-outs for the worked example.
+Readers can verify directly from the saved CSV and JSON files in the
+repository---without GPU access, raw captures, or corpus downloads---all
+summary numbers for Tables~1--9, Supplementary Tables~S1--S2, all
+follow-up analyses, the \S 3 three-stream pooling-invariant residuals, the
+manual fidelity check of sampled one-to-zero labels (\S 3; seed 20260717),
+the worked bilingual example (\S 3, Figure~1(b)), Supplementary Figures~S1--S2
+and standalone figure regeneration, and all offline unit-test suites.
+Raw per-pair attention capture tensors (\texttt{pair\_<id>.npz}, totaling
+approximately 479\,MB across the four models) are not included in the
+GitHub repository. Re-running the core statistical pipeline from scratch
+(E3--E8, D6--D10), the Table~5--6 lexical/combined models, or the \S 4.2
+and \S 4.3 follow-up scripts on CPU requires cached \texttt{.npz} captures
+(plus a local copy of the public TsinghuaAligner dataset where lexical or
+alignment text is needed). Regenerating the raw \texttt{.npz} captures (E2)
+or re-running the counterpart-removal and matched sham-deletion
+interventions (Table~9 Panels~A and~B) requires fresh GPU forward passes
+with the four open-weight MoE models and the public TsinghuaAligner
+dataset.
+
+This supplementary material includes the pre-specified internal analysis
+plan, a mapping between manuscript and code terminology, fixed random seeds
+(42 for the main 400-resample pair-cluster bootstrap; 20260717 for the
+manual label check), per-cell result tables, Supplementary Tables~S1--S2
+and Figures~S1--S2, the manual fidelity check of sampled one-to-zero
+labels, the per-word read-outs for the worked example (\S 3, Figure~1(b)),
+and the scripts and saved numerical results for all follow-up analyses.

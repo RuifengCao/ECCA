@@ -1,10 +1,8 @@
-"""F2 (main-text Figure 2) — per-(layer,expert) Pooled Lift_{1:1} vs Lift_{1:0} scatter.
+"""F2 (earlier standalone version of main-text Figure 2) — per-(layer,expert) Pooled Lift_{1:1} vs Lift_{1:0} scatter.
 
 Reads expert_direct.csv + expert_omission.csv per model, joins on (layer,expert)
 keeping cells with count >= MIN_COUNT on both sides (the E5 well-sampled rule),
-and draws a 2x2 log-log panel grid. The pre-registered hypothesis predicts mass
-in the lower-right quadrant; the positive rank correlation leaves it empty.
-The annotated per-panel rho reproduces E5's Spearman.
+and draws a 2x2 log-log panel grid. The annotated per-panel rho reproduces E5's Spearman.
 """
 from __future__ import annotations
 

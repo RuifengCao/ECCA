@@ -4,7 +4,7 @@
 directory were generated on 2026-07-25, after all confirmatory analyses
 were complete; the completed adjudication was returned on 2026-07-28.
 This is the "manual fidelity check of sampled one-to-zero labels (post
-hoc)" referenced in the Limitations paragraph of the main text. Legacy
+hoc)" referenced in §3 of the main text. Legacy
 note: the scripts and file names in this directory label the class
 `omission`; the manuscript calls it one-to-zero (see
 `EXPERIMENT_NAME_CODE_MAP.md`).
@@ -89,13 +89,7 @@ annotator identified for each of the 17 items.
 
 ## Reading of the result
 
-93.2% of the adjudicated one-to-zero labels are confirmed under expert
-review. The residual 6.8% mislabeled items have a real target-side
-counterpart, so their attention should behave like one-to-one cases;
-contamination of this kind pulls the measured one-to-zero stream toward
-the one-to-one pattern and therefore attenuates, rather than inflates,
-the one-to-one vs. one-to-zero differences the paper reports. This
-reading is descriptive and post hoc.
+The annotator confirmed 232 of 249 labels and identified 17 missed links. We did not test whether these missed links increased or decreased the observed difference between 1:1 and 1:0.
 
 ## Files
 
